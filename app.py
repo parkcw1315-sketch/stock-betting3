@@ -1,6 +1,6 @@
 import streamlit as st
 import FinanceDataReader as fdr
-import pandas_ta as ta
+import pandas-ta as ta
 import pandas as pd
 
 st.set_page_config(page_title="종가 베팅 스캐너", layout="wide")
